@@ -49,7 +49,7 @@ export default async function StudioPage() {
               </span>
             </h1>
             <p className="lede mt-9">
-              Cosmogon Labs is an independent R&amp;D initiative, founded by Keshav Sharma, rethinking how AI understands
+              Cosmogon Labs is an independent R&amp;D initiative, rethinking how AI understands
               and creates for the visual world. Describe your idea, its purpose and the visual direction you envision;
               the system reads curated visual knowledge and composes a responsive experience around it.
             </p>

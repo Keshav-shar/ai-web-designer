@@ -6,54 +6,55 @@
  */
 
 export const PROSPECTS = {
-  eyebrow: "Research directions",
+  eyebrow: "Current Goals",
   title: "Expanding the boundaries of visual intelligence",
   lede:
-    "Cosmogon is an evolving research project, and its current system is a foundation for larger possibilities. " +
     "Every mockup on this page is made on free, low-token APIs: a few small model calls, curated visual knowledge " +
-    "and code that checks the result. These are the directions in progress now.",
-  status: "Planned Update",
+    "and code that checks the result. Working inside that limit shapes how the system thinks, and these are the " +
+    "concrete directions we are building next as foundational research.",
+  status: "Ongoing Updates",
   items: [
     {
       name: "Motion with intent",
       body:
-        "Our pages are reviewed by graphic and motion designers for structure and design. Those reviews grow a " +
-        "library of motion components and static interactions, each tagged by visual domain, frequency and placement, " +
-        "so the system weighs motion alongside type, colour and layout, and every movement serves the composition.",
+        "We review pages with graphic and motion designers to evaluate motion in structure and layout. Those " +
+        "reviews build a library of motion components and static interactions—scored by visual domain, frequency " +
+        "and placement—so movement is weighed alongside type, colour and layout rather than added at random.",
     },
     {
       name: "Relevance at the source",
       body:
-        "Search-based gathering surfaces references that don't fit the brief, and CLIP clustering filters most of " +
-        "them out today. The next step is AI page parsing in the style of Firecrawl, so the system reads each " +
-        "gathered page and keeps only the visual knowledge that is relevant, right at the source.",
+        "Search gathering brings off-brief pages that CLIP clustering currently filters out after the fact. We are " +
+        "investigating AI page parsing in the style of Firecrawl so the system reads each gathered page at the " +
+        "source and keeps only relevant visual knowledge.",
     },
     {
       name: "Style-aware agents",
       body:
-        "Each routed design will carry a set of skills alongside its mockup, so the agents you connect extend your " +
-        "visual language into their own work. A specialised inspector then reviews your product one component at a " +
-        "time (buttons, cards, type) and reports plainly how each one holds up.",
+        "Each routed visual domain can carry reusable skills alongside the mockup so connected agents apply your " +
+        "design language in their own work, while a specialised inspector checks your product component by " +
+        "component—buttons, cards and typography—against deterministic rules.",
     },
     {
       name: "Culturally rooted design",
       body:
-        "Niche and regional styles lose the most when AI designs from averages. We are teaching the system as many " +
-        "of them as it can hold, while keeping visual direction separate from personalisation: local print " +
-        "traditions, craft and signage, the colours of a particular street or season, each preserved as its own " +
-        "visual domain.",
-    },
+        "Regional and niche styles lose the most when AI averages everything together. We are expanding our " +
+        "visual domains—keeping design language separate from personalisation—to preserve local print traditions, " +
+        "craft, signage and seasonal or street palettes as distinct visual domains instead of blending them away.",
+    }
   ],
   goal: {
     tag: "Our mission",
-    lead: "Creativity should not be gated by resources.",
+    lead: "Transitioning to World Watercolour Web",
     body:
-      "A compelling digital experience should not depend on expensive tools, large teams or specialised " +
-      "infrastructure. The next generation of creative systems should be inexpensive to operate, quick to respond, " +
-      "adaptive to context and expressive enough to move beyond repetitive AI-generated aesthetics.",
+      "Good designs should be cheap, quick and measurably effective, not a luxury gated behind large teams or " +
+      "expensive tools. When every small business, studio and side project can afford real visual direction, the " +
+      "web gets richer—more sites that look like themselves, distinct and purposeful instead of converging on the " +
+      "same averaged AI template.",
     split:
-      "Our ambition is not simply to automate website creation. It is to explore a better foundation for how " +
-      "machines understand and participate in visual creativity.",
+      "The modern web is splitting in two: structured data for agents and visual experiences for humans. As AI " +
+      "generates more of the internet, we are building for the human side—combining curated visual knowledge with " +
+      "deterministic checks so creative diversity and cultural identity survive at scale.",
     lanes: [
       {
         name: "Browsing for agents",
@@ -70,6 +71,6 @@ export const PROSPECTS = {
         ours: true,
       },
     ],
-    closing: "A more capable AI. A more expressive web. A more accessible creative future.",
+    closing: "A more capable AI. A way more expressive web. A more dynamically creative future.",
   },
 } as const;
