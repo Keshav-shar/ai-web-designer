@@ -31,7 +31,7 @@ function rng(seed: number) {
 
 const EXTRA_IMGS = [
   { fam: 1, src: "/about/assets/adc355ed2ce4.webp" },
-  { fam: 6, src: "/about/assets/975fb4db6fbf.webp" },
+  { fam: 6, src: "/about/assets/975fb4db6fbf.jpg" },
   { fam: 9, src: "/about/assets/6ab87d0557a4.webp" },
   { fam: 3, src: "/about/assets/9944cd9f5cd2.webp" },
 ];

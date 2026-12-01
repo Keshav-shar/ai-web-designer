@@ -121,7 +121,7 @@ export default function AboutPage() {
         {/* Senku image — no mask, solid hair. The art's hair tips crop flat at the top edge; bottom pushed
             a touch lower so more of the figure sits behind the footer border if the crop looks harsh. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/about/senku-peek.webp" alt="" aria-hidden="true" width={773} height={765} loading="lazy"
+        <img src="/about/senku-peek.jpg" alt="" aria-hidden="true" width={773} height={765} loading="lazy"
           className="pointer-events-none absolute right-0 z-20 h-auto w-[clamp(150px,22vw,330px)] translate-x-[22%] select-none"
           style={{ bottom: "-120px" }} />
       </div>

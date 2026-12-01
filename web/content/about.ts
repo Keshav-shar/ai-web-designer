@@ -20,7 +20,7 @@ export const ABOUT = {
     images: [
       { src: "/about/assets/adc355ed2ce4.webp", caption: "abstract art", tilt: -3 },
       { src: "/about/assets/6ab87d0557a4.webp", caption: "illustration", tilt: 2 },
-      { src: "/about/assets/975fb4db6fbf.webp", caption: "3D render", tilt: -1.5 },
+      { src: "/about/assets/975fb4db6fbf.jpg", caption: "3D render", tilt: -1.5 },
       { src: "/about/assets/9944cd9f5cd2.webp", caption: "website capture", tilt: 2.5 },
     ],
   },

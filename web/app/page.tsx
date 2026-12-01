@@ -85,10 +85,10 @@ export default async function StudioPage() {
           </div>
           <ul className="grid gap-8 md:grid-cols-2">
             {PROSPECTS.items.map((it, i) => (
-              <li key={it.name}>
+              <li key={it.name} className="min-w-0">
                 <Card bar={(["forest", "gold", "vermilion", "teal"] as const)[i % 4]} lift className="h-full">
                   <div className="flex h-full flex-col p-7 pb-8 md:p-8">
-                    <h3 className="display mt-4 whitespace-nowrap text-[clamp(1.35rem,0.95rem+1vw,1.75rem)] leading-[1.08]">{it.name}</h3>
+                    <h3 className="display mt-4 md:whitespace-nowrap text-[clamp(1.35rem,0.95rem+1vw,1.75rem)] leading-[1.08]">{it.name}</h3>
                     <p className="mt-4">{it.body}</p>
                   </div>
                 </Card>
@@ -97,10 +97,10 @@ export default async function StudioPage() {
           </ul>
 
           {/* our goal: why the work matters, and the half of the web it is for */}
-          <div className="card mt-12 grid overflow-hidden bg-forest text-cream md:mt-16 lg:grid-cols-[1.05fr_1fr]">
+          <div className="card mt-12 grid grid-cols-[minmax(0,1fr)] overflow-hidden bg-forest text-cream md:mt-16 lg:grid-cols-[1.05fr_1fr]">
             <div className="flex flex-col justify-center p-7 md:p-12">
               <span><span className="tag tag-gold">{PROSPECTS.goal.tag}</span></span>
-              <p className="display mt-5 text-[clamp(2.2rem,1.6rem+2.2vw,3.1rem)] italic leading-[1.02] text-gold"
+              <p className="display mt-5 text-[clamp(1.9rem,1.6rem+2.2vw,3.1rem)] italic leading-[1.02] text-gold"
                 style={{ fontVariationSettings: '"SOFT" 100, "WONK" 1' }}>
                 {PROSPECTS.goal.lead}
               </p>
